@@ -83,6 +83,7 @@ Feel free to add things via PR — only rule is it has to actually be free (not 
 | [Warp](https://warp.dev) | Actually good terminal |
 | [draw.io](https://draw.io) | Diagrams and flowcharts |
 | [readme.so](https://readme.so) | README builder |
+| [Zipline](https://zipline.fast) | GitHub Actions runners, 12,000 vCPU-minutes free every month |
 
 ---
 
